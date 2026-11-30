@@ -18,9 +18,9 @@ while True:
     if status_plata == "platit":
         print(f"Numar de produse: {numar_produse}, pret: {pret}, status plata: {status_plata}")
         break
-    elif status_plata == "neplatit" or status_plata == "in asteptare":
-        print("Comanda nu este platita, nu poate fi procesata.")
-        continue
+    elif status_plata in ["neplati", "in asteptare"]:
+        print("Comanda nu este platita, sau plata nu a fost inca procesata.")
+       
     else:
         print("Eroare: Status de plata necunoscut.")
-        continue
+    
