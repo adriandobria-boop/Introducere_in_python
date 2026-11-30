@@ -10,8 +10,8 @@ clienți_sâmbătă = int(input("Introduceți numărul de clienți de sâmbătă
 clienți_duminică = int(input("Introduceți numărul de clienți de duminică: "))
 
 # 2-4. Calculul totalurilor
-clienți_zile_lucrătoare = (clienți_luni + clienți_marți + clienți_miercuri
-                           + clienți_joi + clienți_vineri)
+clienți_zile_lucrătoare = clienți_luni + clienți_marți + clienți_miercuri \
+                           + clienți_joi + clienți_vineri
 clienți_zile_weekend = clienți_sâmbătă + clienți_duminică
 clienți_total = clienți_zile_lucrătoare + clienți_zile_weekend
 
@@ -21,14 +21,15 @@ print("Numărul total de clienți în zilele lucrătoare (luni - vineri):", clie
 print("Numărul total de clienți în weekend (sâmbătă și duminică):", clienți_zile_weekend)
 
 # 5. Comparația duminică - sâmbătă (if pe o singură linie)
-print("Duminică a fost o zi de vânzări mai bună decât sâmbătă" if clienți_duminică > clienți_sâmbătă
-      else "Sâmbătă a fost o zi de vânzări mai bună decât duminică")
+print("Duminică a fost o zi de vânzări mai bună decât sâmbătă") if clienți_duminică > clienți_sâmbătă \
+else print("Sâmbătă a fost o zi de vânzări mai bună decât duminică, \
+sau au fost înregistrați același număr de clienți")
 
 # 6. Zile lucrătoare vs. weekend (if-else)
 if clienți_zile_lucrătoare > clienți_zile_weekend:
     print("Zilele lucrătoare au avut mai mulți clienți decât weekendul")
 else:
-    print("Zilele lucrătoare nu au avut mai mulți clienți decât weekendul")
+    print("Zilele lucrătoare nu au avut mai mulți clienți decât weekendul, sau au avut același număr de clienți")
 
 # 7. Verificarea pragului de 100 de clienți în weekend (elif, and, or)
 if clienți_sâmbătă > 100 and clienți_duminică > 100:
